@@ -4,6 +4,10 @@
 
     apt install trurl
 
+## Arch Linux
+
+    pacman -S trurl
+
 ## Red Hat
 
 # macOS
