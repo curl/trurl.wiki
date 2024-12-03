@@ -1,0 +1,19 @@
+# Linux
+
+## debian
+
+    apt install trurl
+
+## Red Hat
+
+# macOS
+
+## macports
+
+## Homebrew
+
+# Build it yourself
+
+1. Download the tarball from https://curl.se/trurl
+2. Run `make`
+3. Invoke `./trurl
