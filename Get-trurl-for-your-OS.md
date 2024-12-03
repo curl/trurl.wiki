@@ -12,6 +12,8 @@
 
 ## Homebrew
 
+    brew install trurl
+
 # Build it yourself
 
 1. Download the tarball from https://curl.se/trurl
