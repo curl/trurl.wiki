@@ -18,4 +18,4 @@
 
 1. Download the tarball from https://curl.se/trurl
 2. Run `make`
-3. Invoke `./trurl
+3. Invoke `./trurl`
