@@ -14,6 +14,17 @@
 
 [package details](https://src.fedoraproject.org/rpms/trurl)
 
+## Nix/NixOS
+
+Depending on your system, one of:
+
+    nix-shell -p trurl
+    nix-env -iA nixpkgs.trurl
+    nix profile install nixpkgs#trurl
+    environment.systemPackages = [ pkgs.trurl ];
+
+[package details](https://search.nixos.org/packages?channel=unstable&show=trurl&from=0&size=50&sort=relevance&type=packages&query=trurl)
+
 # macOS
 
 ## macports
