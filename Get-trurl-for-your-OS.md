@@ -18,6 +18,8 @@
 
 ## macports
 
+    sudo port install trurl
+
 ## Homebrew
 
     brew install trurl
