@@ -8,7 +8,11 @@
 
     pacman -S trurl
 
-## Red Hat
+## Fedora
+
+    dnf install trurl
+
+[package details](https://src.fedoraproject.org/rpms/trurl)
 
 # macOS
 
