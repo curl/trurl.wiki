@@ -1,6 +1,6 @@
 # Linux
 
-## debian
+## debian | ubuntu
 
     apt install trurl
 
