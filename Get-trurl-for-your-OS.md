@@ -25,6 +25,10 @@ Depending on your system, one of:
 
 [package details](https://search.nixos.org/packages?channel=unstable&show=trurl&from=0&size=50&sort=relevance&type=packages&query=trurl)
 
+## Gentoo
+
+    emerge net-misc/trurl
+
 # macOS
 
 ## macports
