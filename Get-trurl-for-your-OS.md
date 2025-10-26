@@ -39,8 +39,17 @@ Depending on your system, one of:
 
     brew install trurl
 
+# Windows
+
+As part of the official curl binary packages (EXPERIMENTAL):
+https://curl.se/windows/
+
+Unstable/development daily builds:
+https://github.com/curl/curl-for-win/actions/workflows/daily.yml
+
 # Build it yourself
 
 1. Download the tarball from https://curl.se/trurl
 2. Run `make`
 3. Invoke `./trurl`
+x.
