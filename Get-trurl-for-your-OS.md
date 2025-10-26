@@ -41,10 +41,10 @@ Depending on your system, one of:
 
 # Windows
 
-As part of the official curl binary packages (EXPERIMENTAL):
+As part of the official curl binary packages (EXPERIMENTAL):<br>
 https://curl.se/windows/
 
-Unstable/development daily builds:
+Unstable/development daily builds:<br>
 https://github.com/curl/curl-for-win/actions/workflows/daily.yml
 
 # Build it yourself
